@@ -1,0 +1,327 @@
+/* CONFIGURAÇÕES GERAIS E PALETA OFICIAL FINDENHUB */
+:root {
+    --azul-petroleo: #1E2A38;     /* Texto principal, títulos e fundos escuros */
+    --azul-inovador: #2C4A7A;     /* Destaques secundários */
+    --azul-neve: #E6EDF4;         /* Fundo secundário, espaço negativo */
+    --branco-gelo: #F4F6F8;       /* Fundo principal da página */
+    --cinza-neutro: #AEB4BC;      /* Contornos, bordas e textos sobre fundo escuro */
+    --cinza-grafite: #5A5F66;     /* Texto de parágrafo e ícones padrão */
+    --verde-ciano: #00D1C1;       /* Destaque principal (Botões CTA) */
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    color: var(--cinza-grafite);
+    line-height: 1.6;
+    background-color: var(--branco-gelo);
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 80px 0;
+}
+
+/* TIPOGRAFIA DO GUIA DE MARCA */
+h1, h2, h3, .logo, .btn-store {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    color: var(--azul-petroleo);
+}
+
+h1 {
+    font-size: 2.6rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 2.2rem;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+h3 {
+    font-size: 1.35rem;
+    margin-bottom: 12px;
+}
+/* NAVBAR */
+.navbar {
+    background-color: var(--white);
+    border-bottom: 1px solid var(--azul-neve);
+}
+.container-nav {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 12px 0;
+}
+.logo-wrapper {
+    display: flex;
+    align-items: center; /* Centraliza a imagem e o texto verticalmente */
+    gap: 15px;           /* Espaçamento entre a logo, a barra e o texto */
+}
+.logo-img {
+    height: 200px;        /* Tamanho da logo */
+    width: auto;
+    display: block;
+}
+.logo-slogan {
+    font-family: 'Manrope', sans-serif;
+    font-size: 2.1rem;  /* Slogan secundário */
+    font-weight: 600;
+    padding-top: 47px;
+    color: var(--azul-inovador);
+    border-left: 1px solid var(--cinza-neutro); /* Linha divisória entre a logo e o texto */
+    padding-left: 35px;  /* Afasta o texto da linha divisória */
+    color: #1E2A38;
+}
+
+/* HERO SECTION */
+.hero {
+    background-color: var(--branco-gelo);
+    border-bottom: 1px solid var(--azul-neve);
+}
+.subtitle {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: var(--cinza-grafite);
+    margin-bottom: 35px;
+}
+
+/* PADRONIZAÇÃO DOS BOTÕES DE DOWNLOAD (CTA VERDE CIANO) */
+.cta-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+.hero .cta-buttons {
+    margin-bottom: 40px;
+}
+.btn-store {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background-color: var(--verde-ciano) !important;
+    color: var(--azul-petroleo) !important;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none !important;
+    width: 250px;
+    transition: all 0.2s ease;
+}
+.btn-store:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 209, 193, 0.4);
+}
+.btn-store i {
+    font-size: 1.7rem;
+    color: var(--azul-petroleo) !important;
+}
+.btn-store span {
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 400;
+    line-height: 1.2;
+    text-align: left;
+}
+.btn-store b {
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    display: block;
+    font-size: 1rem;
+}
+
+/* MOCKUP DO CELULAR */
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.mockup-celular {
+    display: inline-block;
+    background: var(--azul-petroleo); /* Cor que faz a borda preta do celular */
+    padding: 12px;                    /* Espessura da borda do celular */
+    border-radius: 40px;              /* Arredondamento do aparelho */
+    box-shadow: 0 20px 40px rgba(30, 42, 56, 0.15);
+    max-width: 310px;                 /* Controla o tamanho do celular na tela */
+}
+.mockup-celular img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 30px;              /* Arredondamento da imagem interna */
+    display: block;
+}
+
+/* BENEFÍCIOS */
+.features {
+    background-color: var(--white);
+}
+.features-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.feature-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza o ícone no topo */
+    text-align: center;  /* Textos centrados por padrão no celular */
+    padding: 20px;
+}
+
+.feature-card .icon {
+    font-size: 2.5rem;
+    color: var(--cinza-grafite);
+    margin-bottom: 20px;
+}
+
+/* COMO FUNCIONA */
+.how-it-works {
+    background-color: var(--azul-neve);
+}
+.steps-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.step {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Alinha o número ao centro no celular */
+    text-align: center;  /* Texto centrado por padrão no celular */
+}
+.step-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background-color: var(--azul-inovador);
+    color: var(--white);
+    font-family: 'Manrope', sans-serif;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+/* DEPOIMENTOS */
+.testimonials {
+    background-color: var(--white);
+}
+.testimonials-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.testimonial-card {
+    width: 100%;
+    text-align: center;
+    border: 1px solid var(--azul-neve);
+    padding: 40px;
+    border-radius: 8px;
+    background-color: var(--branco-gelo);
+}
+.testimonial-text {
+    font-size: 1.1rem;
+    color: var(--azul-petroleo);
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+/* SEÇÃO FINAL CTA */
+.cta-section {
+    background: linear-gradient(135deg, var(--azul-petroleo) 0%, #2c3a49 100%);
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+.cta-section h2 {
+    color: var(--white);
+    margin-bottom: 15px;
+}
+.cta-section p {
+    color: var(--cinza-neutro);
+    font-size: 1.1rem;
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+}
+
+/* RODAPÉ */
+.footer {
+    background-color: var(--azul-petroleo);
+    color: var(--cinza-neutro);
+    font-size: 0.9rem;
+}
+.footer .container {
+    padding: 45px 0;
+}
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.footer-links a {
+    color: var(--cinza-neutro);
+    text-decoration: none;
+    margin: 0 12px;
+    transition: color 0.2s;
+}
+.footer-links a:hover {
+    color: var(--white);
+}
+
+/* RESPONSIVIDADE (Desktop - Telas acima de 768px) */
+@media (min-width: 768px) {
+    .hero-grid {
+        display: grid;
+        grid-template-columns: 1.2fr 0.8fr;
+        align-items: center;
+        text-align: left;
+        gap: 60px;
+    }
+    .hero h1 {
+        font-size: 3.2rem;
+    }
+    .hero .cta-buttons {
+        flex-direction: row;
+        justify-content: flex-start;
+    }
+
+    
+    .features-grid, .steps-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px;
+    }
+
+    .testimonials-grid {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr); /* alinhar os três lado a lado */
+                gap: 30px;
+                text-align: justify;
+            }
+    .feature-card, .step {
+        text-align: left;
+    }
+    .cta-section .cta-buttons {
+        flex-direction: row;
+        justify-content: center;
+        gap: 20px;
+    }
+    .footer-content {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
